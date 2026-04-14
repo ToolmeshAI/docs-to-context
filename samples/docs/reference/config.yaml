@@ -1,0 +1,11 @@
+bundle:
+  title: Context Bundle
+  include:
+    - docs/**/*.md
+    - docs/**/*.yaml
+  ignore:
+    - node_modules
+    - .git
+consumer:
+  target: coding-agent
+  maxTokensHint: 32000

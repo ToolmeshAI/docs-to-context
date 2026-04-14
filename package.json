@@ -1,0 +1,40 @@
+{
+  "name": "docs-to-context",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Bundle docs into a Markdown context document for AI systems and coding agents.",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": "./src/index.mjs",
+  "bin": {
+    "docs-to-context": "./src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "samples",
+    "docs/releases",
+    "README.md",
+    "README.zh-CN.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "markdown",
+    "docs",
+    "llm",
+    "context"
+  ],
+  "scripts": {
+    "start": "node src/cli.mjs samples/docs",
+    "bundle:sample": "node src/cli.mjs samples/docs -o samples/bundle.md",
+    "test": "node --test"
+  }
+}
