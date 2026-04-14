@@ -2,9 +2,28 @@
 
 # docs-to-context
 
-把一组文档文件打包成一个干净的 Markdown 上下文文档，方便 AI 系统和 coding agent 直接消费。
+![docs-to-context social preview](./docs/assets/social-preview.png)
+
+把分散的文档整理成一份 agent 真正能直接吃下去的 Markdown 上下文包。
 
 `docs-to-context` 是一个零运行时依赖的 Node.js CLI，可以遍历一个或多个文本型输入，输出一个带稳定文件标题的 Markdown bundle。
+
+## 快速看点
+
+- 一条命令就能把多个文件和目录打成一个 bundle，不用再手工复制粘贴文档。
+- 默认会根据输入集合的共同根目录生成稳定标题，也可以用 `--root` 强制指定基准路径。
+- 可以输出到 stdout，也可以通过 `-o, --output` 写入文件，而且会自动创建父目录。
+- 自动跳过不支持的文件、`.git` 和 `node_modules`，同时保持零运行时依赖。
+
+## 从这里开始
+
+```bash
+npx docs-to-context samples/docs -o dist/context.md
+```
+
+如果你经常要把仓库文档喂给 AI 系统或 coding agent，这个工具就是把“整理上下文”这件事一次性做干净。要是它缩短了你的上下文准备时间，欢迎 Star 支持。
+
+![docs-to-context demo](./docs/assets/demo.gif)
 
 ## 功能
 

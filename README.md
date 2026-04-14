@@ -2,9 +2,28 @@
 
 # docs-to-context
 
-Bundle documentation files into one clean Markdown context document for AI systems and coding agents.
+![docs-to-context social preview](./docs/assets/social-preview.png)
+
+Turn scattered docs into one clean Markdown bundle your agents can actually consume.
 
 `docs-to-context` is a zero-dependency Node.js CLI that walks one or more text-heavy inputs and emits a single Markdown bundle with stable file headings.
+
+## Quick Proof
+
+- Bundle multiple files and directories in one command instead of copy-pasting docs by hand.
+- Keep headings stable from the shared input root, or force the path base with `--root`.
+- Write to stdout or an output file with `-o, --output`, with parent directories created automatically.
+- Skip unsupported files plus `.git` and `node_modules`, while keeping the runtime dependency-free.
+
+## Start Here
+
+```bash
+npx docs-to-context samples/docs -o dist/context.md
+```
+
+If you regularly feed repository docs into AI systems or coding agents, this is the "clean it once" CLI. Star the repo if it shortens your context-prep loop.
+
+![docs-to-context demo](./docs/assets/demo.gif)
 
 ## Features
 
